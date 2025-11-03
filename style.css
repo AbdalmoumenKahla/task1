@@ -1,0 +1,135 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.container{
+	 display: flex;
+	 flex-wrap: wrap;
+	 flex-direction: row;
+	 height: 100vh;	
+	 width: 100%;
+	 background-color: rgb(240, 240, 240);
+}
+
+
+
+.dev-container {
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	flex: 70%;
+	background-color: rgb(255, 255, 255);
+	padding: 50px;
+	font-family: Arial, sans-serif;
+}
+
+.image-container {
+  width: 180px;
+  height: 250px;
+  border: 1px solid black;
+  margin-bottom: 25px;
+  margin: 25px auto; 
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-container img {
+  
+  object-fit: cover;
+
+}
+.aboutme-container{
+	flex: 30%;
+	background-color: rgb(26, 54, 54);
+	padding: 20px;
+}
+.name{
+	margin: 0;
+	font-size: 24px;
+	font-weight: bold;
+	color: white;
+	text-align: center;
+}
+.headers{
+	font-size: 24px;
+	font-weight: bold;
+	color: white;
+	margin-top: 20px;
+	margin-bottom: 10px;
+
+}
+.software-developer{
+	margin: 0;
+	font-size: 18px;
+	font-weight: normal;
+	color: rgb(69, 136, 190);
+	text-align: center;
+	margin-top: 10px;
+}
+
+li{
+    margin-left: auto;
+    padding-top: 10px;
+}
+
+contact-info li {
+	margin-left: 0;
+	padding-top: 0;
+	list-style-type: none;
+}
+.aboutme-container ul,
+.dev-container ul:not(.contact-info li) {
+  padding-left: 20px;       
+  margin: 0 0 10px 0;      
+  list-style-position: outside;
+}
+
+.aboutme-container ul li,
+.dev-container ul li:not(.contact-info li) {
+  margin-left: 0;          
+  padding-left: 0;          
+}
+.dev-container h1,
+.dev-container h3,
+.dev-container h4,
+.dev-container p,
+.aboutme-container h1,
+.aboutme-container h3,
+.aboutme-container p {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 10px 0;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+.dev-container::after,
+.aboutme-container::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.job-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.date {
+  float: none;           
+  align-self: flex-end; 
+  width: auto;            
+  font-size: 14px;
+  font-weight: normal;
+  color: gray;
+}
+@media screen and (max-width: 100px) {
+  .container, .aboutme-container {   
+    flex-direction: column;
+  }
+}
