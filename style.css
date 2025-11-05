@@ -5,113 +5,82 @@
 }
 .container{
 	 display: flex;
-	 flex-wrap: wrap;
 	 flex-direction: row;
-	 height: 100vh;	
-	 width: 100%;
-	 background-color: rgb(240, 240, 240);
+   margin:0;
 }
-
-
-
 .dev-container {
 	margin: 0;
-	display: flex;
-	flex-direction: column;
-	flex: 70%;
 	background-color: rgb(255, 255, 255);
 	padding: 50px;
 	font-family: Arial, sans-serif;
 }
+.aboutme-container{
+	background-color: rgb(26, 54, 54);
+	padding: 20px;
+  width:40%;
+  height: 100%;
 
+}
 .image-container {
-  width: 180px;
-  height: 250px;
+  width: 200px;
+  height: 200px;
   border: 1px solid black;
   margin-bottom: 25px;
   margin: 25px auto; 
   border-radius: 50%;
   overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
-.image-container img {
-  
-  object-fit: cover;
-
-}
-.aboutme-container{
-	flex: 30%;
-	background-color: rgb(26, 54, 54);
-	padding: 20px;
-}
-.name{
-	margin: 0;
-	font-size: 24px;
-	font-weight: bold;
-	color: white;
-	text-align: center;
-}
-.headers{
+.aboutme-container > h1{
+  margin: 0;
 	font-size: 24px;
 	font-weight: bold;
 	color: white;
 	margin-top: 20px;
 	margin-bottom: 10px;
+}
+.aboutme-container > ul:not(.contact-info){
+  margin-bottom: 20px;
+  list-style-type: circle; 
+  color: white; 
+  padding-left: 0;
+  margin-left: 20px;
+}
 
+
+.contact-info li{
+    color: white;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
 }
 .software-developer{
-	margin: 0;
-	font-size: 18px;
-	font-weight: normal;
 	color: rgb(69, 136, 190);
 	text-align: center;
-	margin-top: 10px;
+  font-family: 'Times New Roman', Times, serif;
 }
-
 li{
-    margin-left: auto;
     padding-top: 10px;
 }
-
-contact-info li {
-	margin-left: 0;
-	padding-top: 0;
-	list-style-type: none;
-}
-.aboutme-container ul,
-.dev-container ul:not(.contact-info li) {
-  padding-left: 20px;       
-  margin: 0 0 10px 0;      
-  list-style-position: outside;
-}
-
-.aboutme-container ul li,
-.dev-container ul li:not(.contact-info li) {
-  margin-left: 0;          
-  padding-left: 0;          
+i{
+    margin-right: 10px;
+    color: rgb(255, 255, 255);
 }
 .dev-container h1,
-.dev-container h3,
-.dev-container h4,
-.dev-container p,
-.aboutme-container h1,
-.aboutme-container h3,
-.aboutme-container p {
+.aboutme-container h1{
   display: block;
   width: 100%;
   box-sizing: border-box;
-  margin: 10px 0;
+  margin-top: 20px;
   word-wrap: break-word;
-  hyphens: auto;
 }
-
-.dev-container::after,
-.aboutme-container::after {
-  content: "";
-  display: table;
-  clear: both;
+.dev-container h3{
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.dev-container h4{
+  margin-top: 15px;
+  margin-bottom: 10px;
+  color:gray;
 }
 .job-row {
   display: flex;
@@ -119,17 +88,10 @@ contact-info li {
   align-items: center;
   width: 100%;
 }
-
 .date {
-  float: none;           
-  align-self: flex-end; 
-  width: auto;            
-  font-size: 14px;
+  float: right;           
+  text-align: right;           
+  font-size: 15px;
   font-weight: normal;
   color: gray;
-}
-@media screen and (max-width: 100px) {
-  .container, .aboutme-container {   
-    flex-direction: column;
-  }
 }
