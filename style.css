@@ -1,97 +1,101 @@
-*{
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.container{
-	 display: flex;
-	 flex-direction: row;
-   margin:0;
-}
-.dev-container {
-	margin: 0;
-	background-color: rgb(255, 255, 255);
-	padding: 50px;
-	font-family: Arial, sans-serif;
-}
-.aboutme-container{
-	background-color: rgb(26, 54, 54);
-	padding: 20px;
-  width:40%;
-  height: 100%;
 
+body {
+  background-color: gray;
 }
+
+h1 {
+  color: white;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+h3 {
+  margin: 20px 0;
+}
+
+h4 {
+  margin: 15px 0 10px;
+  color: gray;
+}
+
+li {
+  padding-top: 10px;
+}
+
+i {
+  margin-right: 10px;
+  color: white;
+}
+
+.container {
+  display: flex;
+  width: 50%;
+  margin: auto;
+}
+
+.aboutme-container {
+  background-color: rgb(26, 54, 54);
+  padding: 20px;
+  width: 40%;
+  color: white;
+}
+
+.aboutme-container > ul:not(.contact-info) {
+  margin: 0 0 20px 20px;
+  list-style-type: circle;
+}
+
+.contact-info li {
+  list-style-type: none;
+  display: flex;
+}
+
+.dev-container {
+  background-color: white;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.dev-container h1 {
+  color: black;
+}
+
 .image-container {
   width: 200px;
   height: 200px;
   border: 1px solid black;
-  margin-bottom: 25px;
-  margin: 25px auto; 
   border-radius: 50%;
+  margin: 25px auto;
   overflow: hidden;
 }
-.aboutme-container > h1{
-  margin: 0;
-	font-size: 24px;
-	font-weight: bold;
-	color: white;
-	margin-top: 20px;
-	margin-bottom: 10px;
-}
-.aboutme-container > ul:not(.contact-info){
-  margin-bottom: 20px;
-  list-style-type: circle; 
-  color: white; 
-  padding-left: 0;
-  margin-left: 20px;
-}
 
-
-.contact-info li{
-    color: white;
-    list-style-type: none;
-    display: flex;
-    flex-direction: row;
-}
-.software-developer{
-	color: rgb(69, 136, 190);
-	text-align: center;
-  font-family: 'Times New Roman', Times, serif;
-}
-li{
-    padding-top: 10px;
-}
-i{
-    margin-right: 10px;
-    color: rgb(255, 255, 255);
-}
-.dev-container h1,
-.aboutme-container h1{
-  display: block;
-  width: 100%;
-  box-sizing: border-box;
-  margin-top: 20px;
-  word-wrap: break-word;
-}
-.dev-container h3{
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
-.dev-container h4{
+.software-developer {
+  color: rgb(69, 136, 190);
+  text-align: center;
   margin-top: 15px;
-  margin-bottom: 10px;
-  color:gray;
 }
+
 .job-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
 }
+
 .date {
-  float: right;           
-  text-align: right;           
   font-size: 15px;
-  font-weight: normal;
   color: gray;
+}
+
+@media screen and (max-width: 1400px) {
+  .container {
+    width: 100%;
+  }
 }
